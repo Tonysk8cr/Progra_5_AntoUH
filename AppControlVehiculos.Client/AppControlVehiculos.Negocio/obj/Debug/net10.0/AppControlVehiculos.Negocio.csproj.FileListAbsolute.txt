@@ -30,3 +30,4 @@ C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\Pro
 C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Negocio\bin\Debug\net10.0\AppControlVehiculos.AccesoDatos.pdb
 C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Negocio\bin\Debug\net10.0\AppControlVehiculos.Entities.pdb
 C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Negocio\obj\Debug\net10.0\AppContr.68680E24.Up2Date
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Negocio\obj\Debug\net10.0\AppControlVehiculos.Negocio.sourcelink.json

@@ -12,10 +12,11 @@ namespace AppControlVehiculos.API.Controllers
         public MarcaController(IMarcaNegocio repositorio)
         {
 
-            repositorio = _repositorio;
+            _repositorio = repositorio;
 
         }//cierre de constructor
 
+        
         [HttpGet]
         public async Task<IActionResult> Listar()
         {

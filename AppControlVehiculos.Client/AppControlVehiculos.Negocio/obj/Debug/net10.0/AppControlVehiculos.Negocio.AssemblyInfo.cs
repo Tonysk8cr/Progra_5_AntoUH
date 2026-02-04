@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AppControlVehiculos.Negocio")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b6a013f8bf1a17a3b52890c4303fd059a4e2b385")]
 [assembly: System.Reflection.AssemblyProductAttribute("AppControlVehiculos.Negocio")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AppControlVehiculos.Negocio")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
