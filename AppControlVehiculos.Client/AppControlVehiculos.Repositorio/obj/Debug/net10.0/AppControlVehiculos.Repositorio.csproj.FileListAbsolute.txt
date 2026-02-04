@@ -1,0 +1,28 @@
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\bin\Debug\net10.0\AppControlVehiculos.Repositorio.deps.json
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\bin\Debug\net10.0\AppControlVehiculos.Repositorio.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\bin\Debug\net10.0\AppControlVehiculos.Repositorio.pdb
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\obj\Debug\net10.0\AppControlVehiculos.Repositorio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\obj\Debug\net10.0\AppControlVehiculos.Repositorio.AssemblyInfoInputs.cache
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\obj\Debug\net10.0\AppControlVehiculos.Repositorio.AssemblyInfo.cs
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\obj\Debug\net10.0\AppControlVehiculos.Repositorio.csproj.CoreCompileInputs.cache
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\obj\Debug\net10.0\AppControlVehiculos.Repositorio.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\obj\Debug\net10.0\refint\AppControlVehiculos.Repositorio.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\obj\Debug\net10.0\AppControlVehiculos.Repositorio.pdb
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\obj\Debug\net10.0\ref\AppControlVehiculos.Repositorio.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\bin\Debug\net10.0\AppControlVehiculos.Repositorio.deps.json
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\bin\Debug\net10.0\AppControlVehiculos.Repositorio.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\bin\Debug\net10.0\AppControlVehiculos.Repositorio.pdb
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\bin\Debug\net10.0\AppControlVehiculos.AccesoDatos.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\bin\Debug\net10.0\AppControlVehiculos.Entities.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\bin\Debug\net10.0\AppControlVehiculos.AccesoDatos.pdb
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\bin\Debug\net10.0\AppControlVehiculos.Entities.pdb
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\obj\Debug\net10.0\AppControlVehiculos.Repositorio.csproj.AssemblyReference.cache
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\obj\Debug\net10.0\AppControlVehiculos.Repositorio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\obj\Debug\net10.0\AppControlVehiculos.Repositorio.AssemblyInfoInputs.cache
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\obj\Debug\net10.0\AppControlVehiculos.Repositorio.AssemblyInfo.cs
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\obj\Debug\net10.0\AppControlVehiculos.Repositorio.csproj.CoreCompileInputs.cache
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\obj\Debug\net10.0\AppContr.BC2ED0EE.Up2Date
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\obj\Debug\net10.0\AppControlVehiculos.Repositorio.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\obj\Debug\net10.0\refint\AppControlVehiculos.Repositorio.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\obj\Debug\net10.0\AppControlVehiculos.Repositorio.pdb
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Repositorio\obj\Debug\net10.0\ref\AppControlVehiculos.Repositorio.dll

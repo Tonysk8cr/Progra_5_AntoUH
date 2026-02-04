@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "s9Xh8uYR5IA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\tonyi\\OneDrive - Universidad Hispanoamericana\\Universidad\\VI Cuatri\\PrograV\\Semana2\\AppControlVehiculos.Client\\AppControlVehiculosApi\\AppControlVehiculosApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\tonyi\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.2\\microsoft.aspnetcore.openapi.10.0.2.nupkg.sha512",
+    "C:\\Users\\tonyi\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

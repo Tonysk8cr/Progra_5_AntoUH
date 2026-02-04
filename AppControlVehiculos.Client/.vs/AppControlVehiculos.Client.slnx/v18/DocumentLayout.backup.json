@@ -1,0 +1,192 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tonyi\\OneDrive - Universidad Hispanoamericana\\Universidad\\VI Cuatri\\PrograV\\Semana2\\AppControlVehiculos.Client\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FFC37D6B-963C-8089-842A-66C805DABDAE}|AppControlVehiculos.Negocio\\AppControlVehiculos.Negocio.csproj|c:\\users\\tonyi\\onedrive - universidad hispanoamericana\\universidad\\vi cuatri\\prograv\\semana2\\appcontrolvehiculos.client\\appcontrolvehiculos.negocio\\implementaciones\\marcanegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFC37D6B-963C-8089-842A-66C805DABDAE}|AppControlVehiculos.Negocio\\AppControlVehiculos.Negocio.csproj|solutionrelative:appcontrolvehiculos.negocio\\implementaciones\\marcanegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFC37D6B-963C-8089-842A-66C805DABDAE}|AppControlVehiculos.Negocio\\AppControlVehiculos.Negocio.csproj|c:\\users\\tonyi\\onedrive - universidad hispanoamericana\\universidad\\vi cuatri\\prograv\\semana2\\appcontrolvehiculos.client\\appcontrolvehiculos.negocio\\implementaciones\\modelonegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFC37D6B-963C-8089-842A-66C805DABDAE}|AppControlVehiculos.Negocio\\AppControlVehiculos.Negocio.csproj|solutionrelative:appcontrolvehiculos.negocio\\implementaciones\\modelonegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{301ADA48-1A40-C15F-898D-D3070E842988}|AppControlVehiculos.API\\AppControlVehiculos.API.csproj|c:\\users\\tonyi\\onedrive - universidad hispanoamericana\\universidad\\vi cuatri\\prograv\\semana2\\appcontrolvehiculos.client\\appcontrolvehiculos.api\\controllers\\marcacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{301ADA48-1A40-C15F-898D-D3070E842988}|AppControlVehiculos.API\\AppControlVehiculos.API.csproj|solutionrelative:appcontrolvehiculos.api\\controllers\\marcacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFC37D6B-963C-8089-842A-66C805DABDAE}|AppControlVehiculos.Negocio\\AppControlVehiculos.Negocio.csproj|c:\\users\\tonyi\\onedrive - universidad hispanoamericana\\universidad\\vi cuatri\\prograv\\semana2\\appcontrolvehiculos.client\\appcontrolvehiculos.negocio\\interfaces\\imarcanegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFC37D6B-963C-8089-842A-66C805DABDAE}|AppControlVehiculos.Negocio\\AppControlVehiculos.Negocio.csproj|solutionrelative:appcontrolvehiculos.negocio\\interfaces\\imarcanegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFC37D6B-963C-8089-842A-66C805DABDAE}|AppControlVehiculos.Negocio\\AppControlVehiculos.Negocio.csproj|c:\\users\\tonyi\\onedrive - universidad hispanoamericana\\universidad\\vi cuatri\\prograv\\semana2\\appcontrolvehiculos.client\\appcontrolvehiculos.negocio\\interfaces\\imodelonegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFC37D6B-963C-8089-842A-66C805DABDAE}|AppControlVehiculos.Negocio\\AppControlVehiculos.Negocio.csproj|solutionrelative:appcontrolvehiculos.negocio\\interfaces\\imodelonegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{301ADA48-1A40-C15F-898D-D3070E842988}|AppControlVehiculos.API\\AppControlVehiculos.API.csproj|c:\\users\\tonyi\\onedrive - universidad hispanoamericana\\universidad\\vi cuatri\\prograv\\semana2\\appcontrolvehiculos.client\\appcontrolvehiculos.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{301ADA48-1A40-C15F-898D-D3070E842988}|AppControlVehiculos.API\\AppControlVehiculos.API.csproj|solutionrelative:appcontrolvehiculos.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{301ADA48-1A40-C15F-898D-D3070E842988}|AppControlVehiculos.API\\AppControlVehiculos.API.csproj|c:\\users\\tonyi\\onedrive - universidad hispanoamericana\\universidad\\vi cuatri\\prograv\\semana2\\appcontrolvehiculos.client\\appcontrolvehiculos.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{301ADA48-1A40-C15F-898D-D3070E842988}|AppControlVehiculos.API\\AppControlVehiculos.API.csproj|solutionrelative:appcontrolvehiculos.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D9F6AE3-106D-1055-0624-F04266D8CB3D}|AppControlVehiculos.Repositorio\\AppControlVehiculos.Repositorio.csproj|c:\\users\\tonyi\\onedrive - universidad hispanoamericana\\universidad\\vi cuatri\\prograv\\semana2\\appcontrolvehiculos.client\\appcontrolvehiculos.repositorio\\intefaces\\imarcarepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D9F6AE3-106D-1055-0624-F04266D8CB3D}|AppControlVehiculos.Repositorio\\AppControlVehiculos.Repositorio.csproj|solutionrelative:appcontrolvehiculos.repositorio\\intefaces\\imarcarepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D9F6AE3-106D-1055-0624-F04266D8CB3D}|AppControlVehiculos.Repositorio\\AppControlVehiculos.Repositorio.csproj|c:\\users\\tonyi\\onedrive - universidad hispanoamericana\\universidad\\vi cuatri\\prograv\\semana2\\appcontrolvehiculos.client\\appcontrolvehiculos.repositorio\\implementaciones\\modelorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D9F6AE3-106D-1055-0624-F04266D8CB3D}|AppControlVehiculos.Repositorio\\AppControlVehiculos.Repositorio.csproj|solutionrelative:appcontrolvehiculos.repositorio\\implementaciones\\modelorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D9F6AE3-106D-1055-0624-F04266D8CB3D}|AppControlVehiculos.Repositorio\\AppControlVehiculos.Repositorio.csproj|c:\\users\\tonyi\\onedrive - universidad hispanoamericana\\universidad\\vi cuatri\\prograv\\semana2\\appcontrolvehiculos.client\\appcontrolvehiculos.repositorio\\intefaces\\imodelorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D9F6AE3-106D-1055-0624-F04266D8CB3D}|AppControlVehiculos.Repositorio\\AppControlVehiculos.Repositorio.csproj|solutionrelative:appcontrolvehiculos.repositorio\\intefaces\\imodelorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IMarcaNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\tonyi\\OneDrive - Universidad Hispanoamericana\\Universidad\\VI Cuatri\\PrograV\\Semana2\\AppControlVehiculos.Client\\AppControlVehiculos.Negocio\\Interfaces\\IMarcaNegocio.cs",
+              "RelativeDocumentMoniker": "AppControlVehiculos.Negocio\\Interfaces\\IMarcaNegocio.cs",
+              "ToolTip": "C:\\Users\\tonyi\\OneDrive - Universidad Hispanoamericana\\Universidad\\VI Cuatri\\PrograV\\Semana2\\AppControlVehiculos.Client\\AppControlVehiculos.Negocio\\Interfaces\\IMarcaNegocio.cs",
+              "RelativeToolTip": "AppControlVehiculos.Negocio\\Interfaces\\IMarcaNegocio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T02:33:40.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MarcaController.cs",
+              "DocumentMoniker": "C:\\Users\\tonyi\\OneDrive - Universidad Hispanoamericana\\Universidad\\VI Cuatri\\PrograV\\Semana2\\AppControlVehiculos.Client\\AppControlVehiculos.API\\Controllers\\MarcaController.cs",
+              "RelativeDocumentMoniker": "AppControlVehiculos.API\\Controllers\\MarcaController.cs",
+              "ToolTip": "C:\\Users\\tonyi\\OneDrive - Universidad Hispanoamericana\\Universidad\\VI Cuatri\\PrograV\\Semana2\\AppControlVehiculos.Client\\AppControlVehiculos.API\\Controllers\\MarcaController.cs",
+              "RelativeToolTip": "AppControlVehiculos.API\\Controllers\\MarcaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T02:21:57.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\tonyi\\OneDrive - Universidad Hispanoamericana\\Universidad\\VI Cuatri\\PrograV\\Semana2\\AppControlVehiculos.Client\\AppControlVehiculos.API\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "AppControlVehiculos.API\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\tonyi\\OneDrive - Universidad Hispanoamericana\\Universidad\\VI Cuatri\\PrograV\\Semana2\\AppControlVehiculos.Client\\AppControlVehiculos.API\\WeatherForecast.cs",
+              "RelativeToolTip": "AppControlVehiculos.API\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T02:20:11.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ModeloNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\tonyi\\OneDrive - Universidad Hispanoamericana\\Universidad\\VI Cuatri\\PrograV\\Semana2\\AppControlVehiculos.Client\\AppControlVehiculos.Negocio\\Implementaciones\\ModeloNegocio.cs",
+              "RelativeDocumentMoniker": "AppControlVehiculos.Negocio\\Implementaciones\\ModeloNegocio.cs",
+              "ToolTip": "C:\\Users\\tonyi\\OneDrive - Universidad Hispanoamericana\\Universidad\\VI Cuatri\\PrograV\\Semana2\\AppControlVehiculos.Client\\AppControlVehiculos.Negocio\\Implementaciones\\ModeloNegocio.cs",
+              "RelativeToolTip": "AppControlVehiculos.Negocio\\Implementaciones\\ModeloNegocio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T02:04:14.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MarcaNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\tonyi\\OneDrive - Universidad Hispanoamericana\\Universidad\\VI Cuatri\\PrograV\\Semana2\\AppControlVehiculos.Client\\AppControlVehiculos.Negocio\\Implementaciones\\MarcaNegocio.cs",
+              "RelativeDocumentMoniker": "AppControlVehiculos.Negocio\\Implementaciones\\MarcaNegocio.cs",
+              "ToolTip": "C:\\Users\\tonyi\\OneDrive - Universidad Hispanoamericana\\Universidad\\VI Cuatri\\PrograV\\Semana2\\AppControlVehiculos.Client\\AppControlVehiculos.Negocio\\Implementaciones\\MarcaNegocio.cs",
+              "RelativeToolTip": "AppControlVehiculos.Negocio\\Implementaciones\\MarcaNegocio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T02:04:04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tonyi\\OneDrive - Universidad Hispanoamericana\\Universidad\\VI Cuatri\\PrograV\\Semana2\\AppControlVehiculos.Client\\AppControlVehiculos.API\\Program.cs",
+              "RelativeDocumentMoniker": "AppControlVehiculos.API\\Program.cs",
+              "ToolTip": "C:\\Users\\tonyi\\OneDrive - Universidad Hispanoamericana\\Universidad\\VI Cuatri\\PrograV\\Semana2\\AppControlVehiculos.Client\\AppControlVehiculos.API\\Program.cs",
+              "RelativeToolTip": "AppControlVehiculos.API\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T01:11:53.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IMarcaRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\tonyi\\OneDrive - Universidad Hispanoamericana\\Universidad\\VI Cuatri\\PrograV\\Semana2\\AppControlVehiculos.Client\\AppControlVehiculos.Repositorio\\Intefaces\\IMarcaRepositorio.cs",
+              "RelativeDocumentMoniker": "AppControlVehiculos.Repositorio\\Intefaces\\IMarcaRepositorio.cs",
+              "ToolTip": "C:\\Users\\tonyi\\OneDrive - Universidad Hispanoamericana\\Universidad\\VI Cuatri\\PrograV\\Semana2\\AppControlVehiculos.Client\\AppControlVehiculos.Repositorio\\Intefaces\\IMarcaRepositorio.cs",
+              "RelativeToolTip": "AppControlVehiculos.Repositorio\\Intefaces\\IMarcaRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T01:01:48.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IModeloNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\tonyi\\OneDrive - Universidad Hispanoamericana\\Universidad\\VI Cuatri\\PrograV\\Semana2\\AppControlVehiculos.Client\\AppControlVehiculos.Negocio\\Interfaces\\IModeloNegocio.cs",
+              "RelativeDocumentMoniker": "AppControlVehiculos.Negocio\\Interfaces\\IModeloNegocio.cs",
+              "ToolTip": "C:\\Users\\tonyi\\OneDrive - Universidad Hispanoamericana\\Universidad\\VI Cuatri\\PrograV\\Semana2\\AppControlVehiculos.Client\\AppControlVehiculos.Negocio\\Interfaces\\IModeloNegocio.cs",
+              "RelativeToolTip": "AppControlVehiculos.Negocio\\Interfaces\\IModeloNegocio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T01:28:04.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IModeloRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\tonyi\\OneDrive - Universidad Hispanoamericana\\Universidad\\VI Cuatri\\PrograV\\Semana2\\AppControlVehiculos.Client\\AppControlVehiculos.Repositorio\\Intefaces\\IModeloRepositorio.cs",
+              "RelativeDocumentMoniker": "AppControlVehiculos.Repositorio\\Intefaces\\IModeloRepositorio.cs",
+              "ToolTip": "C:\\Users\\tonyi\\OneDrive - Universidad Hispanoamericana\\Universidad\\VI Cuatri\\PrograV\\Semana2\\AppControlVehiculos.Client\\AppControlVehiculos.Repositorio\\Intefaces\\IModeloRepositorio.cs",
+              "RelativeToolTip": "AppControlVehiculos.Repositorio\\Intefaces\\IModeloRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T01:02:36.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ModeloRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\tonyi\\OneDrive - Universidad Hispanoamericana\\Universidad\\VI Cuatri\\PrograV\\Semana2\\AppControlVehiculos.Client\\AppControlVehiculos.Repositorio\\Implementaciones\\ModeloRepositorio.cs",
+              "RelativeDocumentMoniker": "AppControlVehiculos.Repositorio\\Implementaciones\\ModeloRepositorio.cs",
+              "ToolTip": "C:\\Users\\tonyi\\OneDrive - Universidad Hispanoamericana\\Universidad\\VI Cuatri\\PrograV\\Semana2\\AppControlVehiculos.Client\\AppControlVehiculos.Repositorio\\Implementaciones\\ModeloRepositorio.cs",
+              "RelativeToolTip": "AppControlVehiculos.Repositorio\\Implementaciones\\ModeloRepositorio.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T02:53:03.42Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

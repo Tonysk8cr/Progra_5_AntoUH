@@ -1,0 +1,23 @@
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Entities\bin\Debug\net10.0\AppControlVehiculos.Entities.deps.json
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Entities\bin\Debug\net10.0\AppControlVehiculos.Entities.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Entities\bin\Debug\net10.0\AppControlVehiculos.Entities.pdb
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Entities\obj\Debug\net10.0\AppControlVehiculos.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Entities\obj\Debug\net10.0\AppControlVehiculos.Entities.AssemblyInfoInputs.cache
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Entities\obj\Debug\net10.0\AppControlVehiculos.Entities.AssemblyInfo.cs
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Entities\obj\Debug\net10.0\AppControlVehiculos.Entities.csproj.CoreCompileInputs.cache
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Entities\obj\Debug\net10.0\AppControlVehiculos.Entities.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Entities\obj\Debug\net10.0\refint\AppControlVehiculos.Entities.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Entities\obj\Debug\net10.0\AppControlVehiculos.Entities.pdb
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Entities\obj\Debug\net10.0\ref\AppControlVehiculos.Entities.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Entities\obj\Debug\net10.0\AppControlVehiculos.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Entities\obj\Debug\net10.0\AppControlVehiculos.Entities.AssemblyInfoInputs.cache
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Entities\obj\Debug\net10.0\AppControlVehiculos.Entities.AssemblyInfo.cs
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Entities\obj\Debug\net10.0\AppControlVehiculos.Entities.csproj.CoreCompileInputs.cache
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Entities\obj\Debug\net10.0\AppControlVehiculos.Entities.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Entities\obj\Debug\net10.0\refint\AppControlVehiculos.Entities.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Entities\obj\Debug\net10.0\AppControlVehiculos.Entities.pdb
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Entities\bin\Debug\net10.0\AppControlVehiculos.Entities.deps.json
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Entities\bin\Debug\net10.0\AppControlVehiculos.Entities.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Entities\bin\Debug\net10.0\AppControlVehiculos.Entities.pdb
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Entities\obj\Debug\net10.0\AppControlVehiculos.Entities.csproj.AssemblyReference.cache
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Entities\obj\Debug\net10.0\ref\AppControlVehiculos.Entities.dll

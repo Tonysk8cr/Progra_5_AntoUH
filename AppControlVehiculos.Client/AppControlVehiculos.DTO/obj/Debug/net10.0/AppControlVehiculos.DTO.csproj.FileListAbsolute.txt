@@ -1,0 +1,22 @@
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.DTO\bin\Debug\net10.0\AppControlVehiculos.DTO.deps.json
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.DTO\bin\Debug\net10.0\AppControlVehiculos.DTO.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.DTO\bin\Debug\net10.0\AppControlVehiculos.DTO.pdb
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.DTO\obj\Debug\net10.0\AppControlVehiculos.DTO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.DTO\obj\Debug\net10.0\AppControlVehiculos.DTO.AssemblyInfoInputs.cache
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.DTO\obj\Debug\net10.0\AppControlVehiculos.DTO.AssemblyInfo.cs
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.DTO\obj\Debug\net10.0\AppControlVehiculos.DTO.csproj.CoreCompileInputs.cache
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.DTO\obj\Debug\net10.0\AppControlVehiculos.DTO.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.DTO\obj\Debug\net10.0\refint\AppControlVehiculos.DTO.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.DTO\obj\Debug\net10.0\AppControlVehiculos.DTO.pdb
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.DTO\obj\Debug\net10.0\ref\AppControlVehiculos.DTO.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.DTO\bin\Debug\net10.0\AppControlVehiculos.DTO.deps.json
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.DTO\bin\Debug\net10.0\AppControlVehiculos.DTO.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.DTO\bin\Debug\net10.0\AppControlVehiculos.DTO.pdb
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.DTO\obj\Debug\net10.0\AppControlVehiculos.DTO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.DTO\obj\Debug\net10.0\AppControlVehiculos.DTO.AssemblyInfoInputs.cache
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.DTO\obj\Debug\net10.0\AppControlVehiculos.DTO.AssemblyInfo.cs
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.DTO\obj\Debug\net10.0\AppControlVehiculos.DTO.csproj.CoreCompileInputs.cache
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.DTO\obj\Debug\net10.0\AppControlVehiculos.DTO.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.DTO\obj\Debug\net10.0\refint\AppControlVehiculos.DTO.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.DTO\obj\Debug\net10.0\AppControlVehiculos.DTO.pdb
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.DTO\obj\Debug\net10.0\ref\AppControlVehiculos.DTO.dll

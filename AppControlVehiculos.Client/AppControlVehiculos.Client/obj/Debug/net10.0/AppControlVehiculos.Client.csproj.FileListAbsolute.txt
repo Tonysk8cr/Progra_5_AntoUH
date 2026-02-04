@@ -1,0 +1,458 @@
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\appsettings.json
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\AppControlVehiculos.Client.staticwebassets.runtime.json
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\AppControlVehiculos.Client.staticwebassets.endpoints.json
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\AppControlVehiculos.Client.exe
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\AppControlVehiculos.Client.deps.json
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\AppControlVehiculos.Client.runtimeconfig.json
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\AppControlVehiculos.Client.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\AppControlVehiculos.Client.pdb
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppControlVehiculos.Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppControlVehiculos.Client.AssemblyInfoInputs.cache
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppControlVehiculos.Client.AssemblyInfo.cs
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppControlVehiculos.Client.csproj.CoreCompileInputs.cache
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppControlVehiculos.Client.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppControlVehiculos.Client.RazorAssemblyInfo.cache
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppControlVehiculos.Client.RazorAssemblyInfo.cs
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\scopedcss\bundle\AppControlVehiculos.Client.styles.css
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\scopedcss\projectbundle\AppControlVehiculos.Client.bundle.scp.css
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\x54a0yy0i7-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\t9syct19dj-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\r3kxeknjxp-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\y4v4i3bnpy-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\dqy7dm51x6-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\8o0aadaafk-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\2zjtty10ts-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\ssahdfpxx6-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\gp3hhh9tu5-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\wfu11mcy0l-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\ofloldb1a4-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\2g0lmivd9l-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\rmj4w89qld-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\eint2zv86a-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\go0ykh5u4b-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\zlxvzihjss-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\afrj6jx9zx-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\t9h9q6smkv-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\75kungwn67-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\zb0wtp9rvc-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\cleyhgs3qc-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\yknhrrhozg-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\17x05jqd90-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\3iq00c28sh-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\ktw5ibwul5-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\j7eqtqw2h8-{0}-06098lyss8-06098lyss8.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\pog8trycs2-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\1rzqch463a-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\wwktyoruba-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\pcjk2q6y0x-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\p6dor02xl1-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\6b6kqbjrw0-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\sqiaxyzjjo-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\ja8uo3zjot-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\d1xjint3ro-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\jeypbwelys-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\u65zlv8d7s-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\t1fzcsx0ii-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\o0r42712ze-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\x7ul7430sp-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\6oxpslweqx-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\gicgnv3lqa-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\llqjzvfggc-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\djppny9fwy-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\apqbbh7rl6-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\v697ebkeys-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\cgqrcqban7-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\a8ulruu3jz-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\feuqfh9ke5-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\wtuj649s15-{0}-356vix0kms-356vix0kms.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\mn114pebd9-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\lb81n1k56x-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\le9cvvqhji-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\1isyp5ztfl-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\ip0d8dfl18-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\7axn7t14x8-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\ln880nzm0y-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\01rvhtjyox-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\rjegm4gypi-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\spsxq7hzr1-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\hzv6ebun3w-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\0zmkn8u4cc-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\4zmr83cqgh-{0}-kiiq83lp34-kiiq83lp34.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\h5y6r8eyb1-{0}-kiiq83lp34-kiiq83lp34.gz
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppControlVehiculos.Client.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\refint\AppControlVehiculos.Client.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppControlVehiculos.Client.pdb
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppControlVehiculos.Client.genruntimeconfig.cache
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\ref\AppControlVehiculos.Client.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Humanizer.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppControlVehiculos.Client.csproj.AssemblyReference.cache
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppContr.2FF3033E.Up2Date
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\AppControlVehiculos.AccesoDatos.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\AppControlVehiculos.AccesoDatos.pdb
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\AppControlVehiculos.Entities.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\AppControlVehiculos.Entities.pdb
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppControlVehiculos.Client.csproj.AssemblyReference.cache
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppControlVehiculos.Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppControlVehiculos.Client.AssemblyInfoInputs.cache
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppControlVehiculos.Client.AssemblyInfo.cs
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppControlVehiculos.Client.csproj.CoreCompileInputs.cache
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppControlVehiculos.Client.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppControlVehiculos.Client.RazorAssemblyInfo.cache
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppControlVehiculos.Client.RazorAssemblyInfo.cs
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppControlVehiculos.Client.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\refint\AppControlVehiculos.Client.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppControlVehiculos.Client.pdb
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\appsettings.json
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\AppControlVehiculos.Client.staticwebassets.endpoints.json
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\AppControlVehiculos.Client.staticwebassets.runtime.json
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\AppControlVehiculos.Client.exe
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\AppControlVehiculos.Client.deps.json
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\AppControlVehiculos.Client.runtimeconfig.json
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\AppControlVehiculos.Client.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\AppControlVehiculos.Client.pdb
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Humanizer.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\AppControlVehiculos.AccesoDatos.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\AppControlVehiculos.Entities.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\AppControlVehiculos.AccesoDatos.pdb
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\bin\Debug\net10.0\AppControlVehiculos.Entities.pdb
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\scopedcss\bundle\AppControlVehiculos.Client.styles.css
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\scopedcss\projectbundle\AppControlVehiculos.Client.bundle.scp.css
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\x54a0yy0i7-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\t9syct19dj-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\r3kxeknjxp-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\y4v4i3bnpy-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\dqy7dm51x6-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\8o0aadaafk-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\2zjtty10ts-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\ssahdfpxx6-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\gp3hhh9tu5-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\wfu11mcy0l-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\ofloldb1a4-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\2g0lmivd9l-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\rmj4w89qld-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\eint2zv86a-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\go0ykh5u4b-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\zlxvzihjss-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\afrj6jx9zx-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\t9h9q6smkv-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\75kungwn67-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\zb0wtp9rvc-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\cleyhgs3qc-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\yknhrrhozg-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\17x05jqd90-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\3iq00c28sh-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\ktw5ibwul5-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\j7eqtqw2h8-{0}-06098lyss8-06098lyss8.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\pog8trycs2-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\1rzqch463a-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\wwktyoruba-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\pcjk2q6y0x-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\p6dor02xl1-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\6b6kqbjrw0-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\sqiaxyzjjo-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\ja8uo3zjot-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\d1xjint3ro-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\jeypbwelys-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\u65zlv8d7s-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\t1fzcsx0ii-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\o0r42712ze-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\x7ul7430sp-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\6oxpslweqx-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\gicgnv3lqa-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\llqjzvfggc-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\djppny9fwy-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\apqbbh7rl6-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\v697ebkeys-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\cgqrcqban7-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\a8ulruu3jz-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\feuqfh9ke5-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\wtuj649s15-{0}-356vix0kms-356vix0kms.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\mn114pebd9-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\lb81n1k56x-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\le9cvvqhji-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\1isyp5ztfl-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\ip0d8dfl18-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\7axn7t14x8-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\ln880nzm0y-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\01rvhtjyox-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\rjegm4gypi-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\spsxq7hzr1-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\hzv6ebun3w-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\0zmkn8u4cc-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\4zmr83cqgh-{0}-kiiq83lp34-kiiq83lp34.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\compressed\h5y6r8eyb1-{0}-kiiq83lp34-kiiq83lp34.gz
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppContr.2FF3033E.Up2Date
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\AppControlVehiculos.Client.genruntimeconfig.cache
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.Client\obj\Debug\net10.0\ref\AppControlVehiculos.Client.dll

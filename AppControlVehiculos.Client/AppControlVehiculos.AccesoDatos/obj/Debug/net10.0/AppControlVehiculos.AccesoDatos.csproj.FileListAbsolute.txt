@@ -1,0 +1,34 @@
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\bin\Debug\net10.0\AppControlVehiculos.AccesoDatos.deps.json
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\bin\Debug\net10.0\AppControlVehiculos.AccesoDatos.runtimeconfig.json
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\bin\Debug\net10.0\AppControlVehiculos.AccesoDatos.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\bin\Debug\net10.0\AppControlVehiculos.AccesoDatos.pdb
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\obj\Debug\net10.0\AppControlVehiculos.AccesoDatos.csproj.AssemblyReference.cache
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\obj\Debug\net10.0\AppControlVehiculos.AccesoDatos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\obj\Debug\net10.0\AppControlVehiculos.AccesoDatos.AssemblyInfoInputs.cache
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\obj\Debug\net10.0\AppControlVehiculos.AccesoDatos.AssemblyInfo.cs
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\obj\Debug\net10.0\AppControlVehiculos.AccesoDatos.csproj.CoreCompileInputs.cache
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\obj\Debug\net10.0\AppControlVehiculos.AccesoDatos.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\obj\Debug\net10.0\refint\AppControlVehiculos.AccesoDatos.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\obj\Debug\net10.0\AppControlVehiculos.AccesoDatos.pdb
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\obj\Debug\net10.0\AppControlVehiculos.AccesoDatos.genruntimeconfig.cache
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\obj\Debug\net10.0\ref\AppControlVehiculos.AccesoDatos.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\bin\Debug\net10.0\AppControlVehiculos.Entities.dll
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\bin\Debug\net10.0\AppControlVehiculos.Entities.pdb
+C:\Users\Jonathan\source\repos\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\obj\Debug\net10.0\AppContr.67737640.Up2Date
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\bin\Debug\net10.0\AppControlVehiculos.AccesoDatos.deps.json
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\bin\Debug\net10.0\AppControlVehiculos.AccesoDatos.runtimeconfig.json
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\bin\Debug\net10.0\AppControlVehiculos.AccesoDatos.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\bin\Debug\net10.0\AppControlVehiculos.AccesoDatos.pdb
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\bin\Debug\net10.0\AppControlVehiculos.Entities.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\bin\Debug\net10.0\AppControlVehiculos.Entities.pdb
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\obj\Debug\net10.0\AppControlVehiculos.AccesoDatos.csproj.AssemblyReference.cache
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\obj\Debug\net10.0\AppControlVehiculos.AccesoDatos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\obj\Debug\net10.0\AppControlVehiculos.AccesoDatos.AssemblyInfoInputs.cache
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\obj\Debug\net10.0\AppControlVehiculos.AccesoDatos.AssemblyInfo.cs
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\obj\Debug\net10.0\AppControlVehiculos.AccesoDatos.csproj.CoreCompileInputs.cache
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\obj\Debug\net10.0\AppContr.67737640.Up2Date
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\obj\Debug\net10.0\AppControlVehiculos.AccesoDatos.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\obj\Debug\net10.0\refint\AppControlVehiculos.AccesoDatos.dll
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\obj\Debug\net10.0\AppControlVehiculos.AccesoDatos.pdb
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\obj\Debug\net10.0\AppControlVehiculos.AccesoDatos.genruntimeconfig.cache
+C:\Users\tonyi\OneDrive - Universidad Hispanoamericana\Universidad\VI Cuatri\PrograV\Semana2\AppControlVehiculos.Client\AppControlVehiculos.AccesoDatos\obj\Debug\net10.0\ref\AppControlVehiculos.AccesoDatos.dll
